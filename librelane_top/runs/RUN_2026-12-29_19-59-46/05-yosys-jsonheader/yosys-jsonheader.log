@@ -1,0 +1,1851 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)
+
+1. Executing Verilog-2005 frontend: /home/vboxuser/picorv32_soc/librelane_top/runs/RUN_2026-12-29_19-59-46/tmp/6f4f8f56639a42ee9c57c31f53422358.bb.v
+Parsing SystemVerilog input from `/home/vboxuser/picorv32_soc/librelane_top/runs/RUN_2026-12-29_19-59-46/tmp/6f4f8f56639a42ee9c57c31f53422358.bb.v' to AST representation.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_20_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_40_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_60_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_80_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_2'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_4'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21bo_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21bo_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21bo_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a222oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufbuf_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufbuf_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufinv_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufinv_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s15_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s15_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s18_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s18_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s25_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s25_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s50_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s50_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinvlp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinvlp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__conb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_3'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfbbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfbbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfbbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfsbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfsbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfstp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfstp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfstp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__diode_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlygate4sd1_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlygate4sd2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlygate4sd3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlymetal6s2s_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlymetal6s4s_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlymetal6s6s_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__edfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__edfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fa_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fa_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fa_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fah_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fahcin_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fahcon_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ha_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ha_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ha_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_bleeder_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_3'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso0n_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso0p_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso1n_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso1p_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputisolatch_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrckapwr_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__macro_sparecell'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__maj3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__maj3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__maj3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2i_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2i_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2i_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ba_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ba_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ba_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21bai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21bai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21bai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__probe_p_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__probec_p_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfbbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfbbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfbbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfsbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfsbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfstp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfstp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfstp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tap_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tap_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvgnd2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvgnd_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvpwrvgnd_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor3_4'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: /home/vboxuser/picorv32_soc/librelane_top/src/axi_decoder.v
+Parsing SystemVerilog input from `/home/vboxuser/picorv32_soc/librelane_top/src/axi_decoder.v' to AST representation.
+Storing AST representation for module `$abstract\axi_decoder'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /home/vboxuser/picorv32_soc/librelane_top/src/axi_lite_interconnect.v
+Parsing SystemVerilog input from `/home/vboxuser/picorv32_soc/librelane_top/src/axi_lite_interconnect.v' to AST representation.
+Storing AST representation for module `$abstract\axi_lite_interconnect'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: /home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v
+Parsing SystemVerilog input from `/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v' to AST representation.
+Storing AST representation for module `$abstract\picorv32'.
+Storing AST representation for module `$abstract\picorv32_regs'.
+Storing AST representation for module `$abstract\picorv32_pcpi_mul'.
+Storing AST representation for module `$abstract\picorv32_pcpi_fast_mul'.
+Storing AST representation for module `$abstract\picorv32_pcpi_div'.
+Storing AST representation for module `$abstract\picorv32_axi'.
+Storing AST representation for module `$abstract\picorv32_axi_adapter'.
+Storing AST representation for module `$abstract\picorv32_wb'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: /home/vboxuser/picorv32_soc/librelane_top/src/rom.v
+Parsing SystemVerilog input from `/home/vboxuser/picorv32_soc/librelane_top/src/rom.v' to AST representation.
+Storing AST representation for module `$abstract\rom'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: /home/vboxuser/picorv32_soc/librelane_top/src/rom_lut.v
+Parsing SystemVerilog input from `/home/vboxuser/picorv32_soc/librelane_top/src/rom_lut.v' to AST representation.
+Storing AST representation for module `$abstract\rom_lut'.
+Successfully finished Verilog frontend.
+
+7. Executing Verilog-2005 frontend: /home/vboxuser/picorv32_soc/librelane_top/src/sram.v
+Parsing SystemVerilog input from `/home/vboxuser/picorv32_soc/librelane_top/src/sram.v' to AST representation.
+Storing AST representation for module `$abstract\sram'.
+Successfully finished Verilog frontend.
+
+8. Executing Verilog-2005 frontend: /home/vboxuser/picorv32_soc/librelane_top/src/top.v
+Parsing SystemVerilog input from `/home/vboxuser/picorv32_soc/librelane_top/src/top.v' to AST representation.
+Storing AST representation for module `$abstract\top'.
+Successfully finished Verilog frontend.
+
+9. Executing Verilog-2005 frontend: /home/vboxuser/picorv32_soc/librelane_top/src/uart_axi.v
+Parsing SystemVerilog input from `/home/vboxuser/picorv32_soc/librelane_top/src/uart_axi.v' to AST representation.
+Storing AST representation for module `$abstract\uart_axi'.
+Successfully finished Verilog frontend.
+
+10. Executing Verilog-2005 frontend: /home/vboxuser/picorv32_soc/librelane_top/src/uart_rx.v
+Parsing SystemVerilog input from `/home/vboxuser/picorv32_soc/librelane_top/src/uart_rx.v' to AST representation.
+Storing AST representation for module `$abstract\uart_rx'.
+Successfully finished Verilog frontend.
+
+11. Executing Verilog-2005 frontend: /home/vboxuser/picorv32_soc/librelane_top/src/uart_tx.v
+Parsing SystemVerilog input from `/home/vboxuser/picorv32_soc/librelane_top/src/uart_tx.v' to AST representation.
+Storing AST representation for module `$abstract\uart_tx'.
+Successfully finished Verilog frontend.
+
+12. Executing HIERARCHY pass (managing design hierarchy).
+
+13. Executing AST frontend in derive mode using pre-parsed AST for module `\top'.
+Generating RTLIL representation for module `\top'.
+
+13.1. Analyzing design hierarchy..
+Top module:  \top
+Parameter \CLK_FREQ = 50000000
+Parameter \BAUD_RATE = 115200
+
+13.2. Executing AST frontend in derive mode using pre-parsed AST for module `\uart_axi'.
+Parameter \CLK_FREQ = 50000000
+Parameter \BAUD_RATE = 115200
+Generating RTLIL representation for module `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi'.
+Parameter \MEM_DEPTH = 64
+
+13.3. Executing AST frontend in derive mode using pre-parsed AST for module `\sram'.
+Parameter \MEM_DEPTH = 64
+Generating RTLIL representation for module `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000'.
+Parameter \MEM_DEPTH = 2048
+
+13.4. Executing AST frontend in derive mode using pre-parsed AST for module `\rom'.
+Parameter \MEM_DEPTH = 2048
+Generating RTLIL representation for module `$paramod\rom\MEM_DEPTH=s32'00000000000000000000100000000000'.
+
+13.5. Executing AST frontend in derive mode using pre-parsed AST for module `\axi_lite_interconnect'.
+Generating RTLIL representation for module `\axi_lite_interconnect'.
+Parameter \ENABLE_COUNTERS = 1
+Parameter \ENABLE_REGS_16_31 = 1
+Parameter \TWO_STAGE_SHIFT = 1
+Parameter \BARREL_SHIFTER = 0
+Parameter \COMPRESSED_ISA = 0
+Parameter \CATCH_MISALIGN = 1
+Parameter \CATCH_ILLINSN = 1
+Parameter \ENABLE_MUL = 0
+Parameter \ENABLE_DIV = 0
+Parameter \PROGADDR_RESET = 0
+Parameter \STACKADDR = 65788
+
+13.6. Executing AST frontend in derive mode using pre-parsed AST for module `\picorv32'.
+Parameter \ENABLE_COUNTERS = 1
+Parameter \ENABLE_REGS_16_31 = 1
+Parameter \TWO_STAGE_SHIFT = 1
+Parameter \BARREL_SHIFTER = 0
+Parameter \COMPRESSED_ISA = 0
+Parameter \CATCH_MISALIGN = 1
+Parameter \CATCH_ILLINSN = 1
+Parameter \ENABLE_MUL = 0
+Parameter \ENABLE_DIV = 0
+Parameter \PROGADDR_RESET = 0
+Parameter \STACKADDR = 65788
+Generating RTLIL representation for module `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32'.
+
+13.7. Analyzing design hierarchy..
+Top module:  \top
+Used module:     $paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi
+Used module:     $paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000
+Used module:     $paramod\rom\MEM_DEPTH=s32'00000000000000000000100000000000
+Used module:     \axi_lite_interconnect
+Used module:     $paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32
+
+13.8. Executing AST frontend in derive mode using pre-parsed AST for module `\axi_decoder'.
+Generating RTLIL representation for module `\axi_decoder'.
+Parameter \CLK_FREQ = 50000000
+Parameter \BAUD_RATE = 115200
+
+13.9. Executing AST frontend in derive mode using pre-parsed AST for module `\uart_rx'.
+Parameter \CLK_FREQ = 50000000
+Parameter \BAUD_RATE = 115200
+Generating RTLIL representation for module `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx'.
+Parameter \CLK_FREQ = 50000000
+Parameter \BAUD_RATE = 115200
+
+13.10. Executing AST frontend in derive mode using pre-parsed AST for module `\uart_tx'.
+Parameter \CLK_FREQ = 50000000
+Parameter \BAUD_RATE = 115200
+Generating RTLIL representation for module `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_tx'.
+
+13.11. Executing AST frontend in derive mode using pre-parsed AST for module `\rom_lut'.
+Generating RTLIL representation for module `\rom_lut'.
+
+13.12. Analyzing design hierarchy..
+Top module:  \top
+Used module:     $paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi
+Used module:         $paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx
+Used module:         $paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_tx
+Used module:     $paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000
+Used module:     $paramod\rom\MEM_DEPTH=s32'00000000000000000000100000000000
+Used module:         \rom_lut
+Used module:     \axi_lite_interconnect
+Used module:         \axi_decoder
+Used module:     $paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32
+
+13.13. Analyzing design hierarchy..
+Top module:  \top
+Used module:     $paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi
+Used module:         $paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx
+Used module:         $paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_tx
+Used module:     $paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000
+Used module:     $paramod\rom\MEM_DEPTH=s32'00000000000000000000100000000000
+Used module:         \rom_lut
+Used module:     \axi_lite_interconnect
+Used module:         \axi_decoder
+Used module:     $paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32
+Removing unused module `$abstract\uart_tx'.
+Removing unused module `$abstract\uart_rx'.
+Removing unused module `$abstract\uart_axi'.
+Removing unused module `$abstract\top'.
+Removing unused module `$abstract\sram'.
+Removing unused module `$abstract\rom_lut'.
+Removing unused module `$abstract\rom'.
+Removing unused module `$abstract\picorv32_wb'.
+Removing unused module `$abstract\picorv32_axi_adapter'.
+Removing unused module `$abstract\picorv32_axi'.
+Removing unused module `$abstract\picorv32_pcpi_div'.
+Removing unused module `$abstract\picorv32_pcpi_fast_mul'.
+Removing unused module `$abstract\picorv32_pcpi_mul'.
+Removing unused module `$abstract\picorv32_regs'.
+Removing unused module `$abstract\picorv32'.
+Removing unused module `$abstract\axi_lite_interconnect'.
+Removing unused module `$abstract\axi_decoder'.
+Removed 17 unused modules.
+Renaming module top to top.
+
+14. Executing PROC pass (convert processes to netlists).
+
+14.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:206$1073'.
+Removing empty process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:206$1073'.
+Found and cleaned up 17 empty switches in `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+Found and cleaned up 1 empty switch in `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1348$878'.
+Found and cleaned up 6 empty switches in `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:546$514'.
+Removing empty process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:546$514'.
+Cleaned up 25 empty switches.
+
+14.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 4 switch rules as full_case in process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/top.v:83$6 in module top.
+Marked 7 switch rules as full_case in process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_axi.v:90$38 in module $paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.
+Marked 7 switch rules as full_case in process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130 in module $paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.
+Marked 1 switch rules as full_case in process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/rom_lut.v:5$1097 in module rom_lut.
+Removed 1 dead cases from process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_tx.v:27$1088 in module $paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_tx.
+Marked 6 switch rules as full_case in process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_tx.v:27$1088 in module $paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_tx.
+Removed 1 dead cases from process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_rx.v:41$1076 in module $paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.
+Marked 7 switch rules as full_case in process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_rx.v:41$1076 in module $paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.
+Marked 1 switch rules as full_case in process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_rx.v:26$1075 in module $paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.
+Marked 1 switch rules as full_case in process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/axi_decoder.v:5$1074 in module axi_decoder.
+Marked 34 switch rules as full_case in process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894 in module $paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.
+Marked 1 switch rules as full_case in process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1337$869 in module $paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.
+Marked 2 switch rules as full_case in process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1309$857 in module $paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.
+Marked 2 switch rules as full_case in process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1295$852 in module $paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.
+Marked 8 switch rules as full_case in process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1186$817 in module $paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.
+Marked 3 switch rules as full_case in process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554 in module $paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.
+Marked 3 switch rules as full_case in process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:809$552 in module $paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.
+Marked 2 switch rules as full_case in process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:778$548 in module $paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.
+Marked 48 switch rules as full_case in process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:701$547 in module $paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.
+Marked 4 switch rules as full_case in process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:565$523 in module $paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.
+Marked 1 switch rules as full_case in process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:430$485 in module $paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.
+Removed 2 dead cases from process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:401$482 in module $paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.
+Marked 2 switch rules as full_case in process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:401$482 in module $paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.
+Marked 1 switch rules as full_case in process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:390$477 in module $paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.
+Marked 1 switch rules as full_case in process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:325$403 in module $paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.
+Marked 3 switch rules as full_case in process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/axi_lite_interconnect.v:59$334 in module axi_lite_interconnect.
+Marked 3 switch rules as full_case in process $proc$/home/vboxuser/picorv32_soc/librelane_top/src/rom.v:68$323 in module $paramod\rom\MEM_DEPTH=s32'00000000000000000000100000000000.
+Removed a total of 4 dead cases.
+
+14.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 11 redundant assignments.
+Promoted 136 assignments to connections.
+
+14.4. Executing PROC_INIT pass (extract init attributes).
+
+14.5. Executing PROC_ARST pass (detect async resets in processes).
+
+14.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 1 switch.
+<suppressed ~254 debug messages>
+
+14.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\top.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/top.v:83$6'.
+     1/12: $0\ready_r[0:0]
+     2/12: $0\rdata_r[31:0]
+     3/12: $0\m_axi_rready[0:0]
+     4/12: $0\m_axi_arvalid[0:0]
+     5/12: $0\m_axi_araddr[31:0]
+     6/12: $0\m_axi_bready[0:0]
+     7/12: $0\m_axi_wvalid[0:0]
+     8/12: $0\m_axi_wstrb_r[3:0]
+     9/12: $0\m_axi_wdata[31:0]
+    10/12: $0\m_axi_awvalid[0:0]
+    11/12: $0\m_axi_awaddr[31:0]
+    12/12: $0\b_state[2:0]
+Creating decoders for process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_axi.v:90$38'.
+     1/13: $0\tx_valid[0:0]
+     2/13: $0\r_data[31:0]
+     3/13: $0\r_vld[0:0]
+     4/13: $0\rx_buf_valid[0:0]
+     5/13: $0\rx_buf_data[7:0]
+     6/13: $0\tx_data[7:0]
+     7/13: $0\buf_valid[0:0]
+     8/13: $0\buf_data[7:0]
+     9/13: $0\b_vld[0:0]
+    10/13: $0\w_byte[7:0]
+    11/13: $0\aw_addr_r[31:0]
+    12/13: $0\w_got[0:0]
+    13/13: $0\aw_got[0:0]
+Creating decoders for process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+     1/109: $3$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:76$122_EN[31:0]$311
+     2/109: $3$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:76$122_DATA[31:0]$310
+     3/109: $3$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:76$122_ADDR[5:0]$309
+     4/109: $3$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:75$121_EN[31:0]$308
+     5/109: $3$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:75$121_DATA[31:0]$307
+     6/109: $3$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:75$121_ADDR[5:0]$306
+     7/109: $3$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:74$120_EN[31:0]$305
+     8/109: $3$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:74$120_DATA[31:0]$304
+     9/109: $3$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:74$120_ADDR[5:0]$303
+    10/109: $3$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:73$119_EN[31:0]$302
+    11/109: $3$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:73$119_DATA[31:0]$301
+    12/109: $3$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:73$119_ADDR[5:0]$300
+    13/109: $2$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:76$122_EN[31:0]$299
+    14/109: $2$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:76$122_DATA[31:0]$298
+    15/109: $2$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:76$122_ADDR[5:0]$297
+    16/109: $2$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:75$121_EN[31:0]$296
+    17/109: $2$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:75$121_DATA[31:0]$295
+    18/109: $2$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:75$121_ADDR[5:0]$294
+    19/109: $2$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:74$120_EN[31:0]$293
+    20/109: $2$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:74$120_DATA[31:0]$292
+    21/109: $2$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:74$120_ADDR[5:0]$291
+    22/109: $2$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:73$119_EN[31:0]$290
+    23/109: $2$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:73$119_DATA[31:0]$289
+    24/109: $2$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:73$119_ADDR[5:0]$288
+    25/109: $1\i[31:0]
+    26/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$118_EN[31:0]$270
+    27/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$117_EN[31:0]$269
+    28/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$116_EN[31:0]$268
+    29/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$115_EN[31:0]$267
+    30/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$114_EN[31:0]$266
+    31/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$113_EN[31:0]$265
+    32/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$112_EN[31:0]$264
+    33/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$111_EN[31:0]$263
+    34/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$110_EN[31:0]$262
+    35/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$109_EN[31:0]$261
+    36/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$108_EN[31:0]$260
+    37/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$107_EN[31:0]$259
+    38/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$106_EN[31:0]$258
+    39/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$105_EN[31:0]$257
+    40/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$104_EN[31:0]$256
+    41/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$103_EN[31:0]$255
+    42/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$102_EN[31:0]$254
+    43/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$101_EN[31:0]$253
+    44/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$100_EN[31:0]$252
+    45/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$99_EN[31:0]$251
+    46/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$98_EN[31:0]$250
+    47/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$97_EN[31:0]$249
+    48/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$96_EN[31:0]$248
+    49/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$95_EN[31:0]$247
+    50/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$94_EN[31:0]$246
+    51/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$93_EN[31:0]$245
+    52/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$92_EN[31:0]$244
+    53/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$91_EN[31:0]$243
+    54/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$90_EN[31:0]$242
+    55/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$89_EN[31:0]$241
+    56/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$88_EN[31:0]$240
+    57/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$87_EN[31:0]$239
+    58/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$86_EN[31:0]$238
+    59/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$85_EN[31:0]$237
+    60/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$84_EN[31:0]$236
+    61/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$83_EN[31:0]$235
+    62/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$82_EN[31:0]$234
+    63/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$81_EN[31:0]$233
+    64/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$80_EN[31:0]$232
+    65/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$79_EN[31:0]$231
+    66/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$78_EN[31:0]$230
+    67/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$77_EN[31:0]$229
+    68/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$76_EN[31:0]$228
+    69/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$75_EN[31:0]$227
+    70/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$74_EN[31:0]$226
+    71/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$73_EN[31:0]$225
+    72/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$72_EN[31:0]$224
+    73/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$71_EN[31:0]$223
+    74/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$70_EN[31:0]$222
+    75/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$69_EN[31:0]$221
+    76/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$68_EN[31:0]$220
+    77/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$67_EN[31:0]$219
+    78/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$66_EN[31:0]$218
+    79/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$65_EN[31:0]$217
+    80/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$64_EN[31:0]$216
+    81/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$63_EN[31:0]$215
+    82/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$62_EN[31:0]$214
+    83/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$61_EN[31:0]$213
+    84/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$60_EN[31:0]$212
+    85/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$59_EN[31:0]$211
+    86/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$58_EN[31:0]$210
+    87/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$57_EN[31:0]$209
+    88/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$56_EN[31:0]$208
+    89/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$55_EN[31:0]$207
+    90/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:76$122_EN[31:0]$282
+    91/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:76$122_DATA[31:0]$281
+    92/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:76$122_ADDR[5:0]$280
+    93/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:75$121_EN[31:0]$279
+    94/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:75$121_DATA[31:0]$278
+    95/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:75$121_ADDR[5:0]$277
+    96/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:74$120_EN[31:0]$276
+    97/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:74$120_DATA[31:0]$275
+    98/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:74$120_ADDR[5:0]$274
+    99/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:73$119_EN[31:0]$273
+   100/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:73$119_DATA[31:0]$272
+   101/109: $1$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:73$119_ADDR[5:0]$271
+   102/109: $0\r_data_r[31:0]
+   103/109: $0\w_strb_r[3:0]
+   104/109: $0\w_data_r[31:0]
+   105/109: $0\r_vld[0:0]
+   106/109: $0\b_vld[0:0]
+   107/109: $0\aw_addr_r[31:0]
+   108/109: $0\w_got[0:0]
+   109/109: $0\aw_got[0:0]
+Creating decoders for process `\rom_lut.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/rom_lut.v:5$1097'.
+     1/1: $1\data[31:0]
+Creating decoders for process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_tx.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_tx.v:27$1088'.
+     1/5: $0\clk_cnt[15:0]
+     2/5: $0\shift_reg[7:0]
+     3/5: $0\bit_cnt[2:0]
+     4/5: $0\state[1:0]
+     5/5: $0\tx[0:0]
+Creating decoders for process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_rx.v:41$1076'.
+     1/6: $0\data_valid[0:0]
+     2/6: $0\clk_cnt[15:0]
+     3/6: $0\shift_reg[7:0]
+     4/6: $0\bit_cnt[2:0]
+     5/6: $0\state[1:0]
+     6/6: $0\data_out[7:0]
+Creating decoders for process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_rx.v:26$1075'.
+     1/2: $0\rx_sync1[0:0]
+     2/2: $0\rx_sync0[0:0]
+Creating decoders for process `\axi_decoder.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/axi_decoder.v:5$1074'.
+     1/1: $1\sel[2:0]
+Creating decoders for process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+     1/78: $17\next_irq_pending[2:2]
+     2/78: $16\next_irq_pending[2:2]
+     3/78: $15\next_irq_pending[2:2]
+     4/78: $14\next_irq_pending[2:2]
+     5/78: $13\next_irq_pending[2:2]
+     6/78: $12\next_irq_pending[2:2]
+     7/78: $11\next_irq_pending[2:2]
+     8/78: $2\next_irq_pending[31:0] [31:2]
+     9/78: $3\set_mem_do_rdata[0:0]
+    10/78: $2\next_irq_pending[31:0] [1]
+    11/78: $3\set_mem_do_wdata[0:0]
+    12/78: $2\next_irq_pending[31:0] [0]
+    13/78: $4\set_mem_do_rinst[0:0]
+    14/78: $3\set_mem_do_rinst[0:0]
+    15/78: $4\set_mem_do_wdata[0:0]
+    16/78: $9\next_irq_pending[1:1]
+    17/78: $8\next_irq_pending[1:1]
+    18/78: $7\next_irq_pending[1:1]
+    19/78: $4\set_mem_do_rdata[0:0]
+    20/78: $5\next_irq_pending[1:1]
+    21/78: $4\next_irq_pending[1:1]
+    22/78: $10\next_irq_pending[1:1]
+    23/78: $5\set_mem_do_rinst[0:0]
+    24/78: $6\next_irq_pending[1:1]
+    25/78: $3\next_irq_pending[31:0]
+    26/78: $3\current_pc[31:0]
+    27/78: $2\current_pc[31:0]
+    28/78: $2\set_mem_do_wdata[0:0]
+    29/78: $2\set_mem_do_rdata[0:0]
+    30/78: $2\set_mem_do_rinst[0:0]
+    31/78: $1\next_irq_pending[31:0]
+    32/78: $1\current_pc[31:0]
+    33/78: $1\set_mem_do_wdata[0:0]
+    34/78: $1\set_mem_do_rdata[0:0]
+    35/78: $1\set_mem_do_rinst[0:0]
+    36/78: $0\trace_data[35:0]
+    37/78: $0\count_cycle[63:0]
+    38/78: $0\trace_valid[0:0]
+    39/78: $0\do_waitirq[0:0]
+    40/78: $0\decoder_pseudo_trigger[0:0]
+    41/78: $0\decoder_trigger[0:0]
+    42/78: $0\alu_wait_2[0:0]
+    43/78: $0\alu_wait[0:0]
+    44/78: $0\reg_out[31:0]
+    45/78: $0\reg_sh[4:0]
+    46/78: $0\trap[0:0]
+    47/78: $0\pcpi_timeout[0:0]
+    48/78: $0\latched_rd[4:0]
+    49/78: $0\latched_is_lb[0:0]
+    50/78: $0\latched_is_lh[0:0]
+    51/78: $0\latched_is_lu[0:0]
+    52/78: $0\latched_trace[0:0]
+    53/78: $0\latched_compr[0:0]
+    54/78: $0\latched_branch[0:0]
+    55/78: $0\latched_stalu[0:0]
+    56/78: $0\latched_store[0:0]
+    57/78: $0\irq_state[1:0]
+    58/78: $0\cpu_state[7:0]
+    59/78: $0\dbg_rs2val_valid[0:0]
+    60/78: $0\dbg_rs1val_valid[0:0]
+    61/78: $0\dbg_rs2val[31:0]
+    62/78: $0\dbg_rs1val[31:0]
+    63/78: $0\mem_do_wdata[0:0]
+    64/78: $0\mem_do_rdata[0:0]
+    65/78: $0\mem_do_rinst[0:0]
+    66/78: $0\mem_do_prefetch[0:0]
+    67/78: $0\mem_wordsize[1:0]
+    68/78: $0\timer[31:0]
+    69/78: $0\irq_mask[31:0]
+    70/78: $0\irq_active[0:0]
+    71/78: $0\irq_delay[0:0]
+    72/78: $0\reg_op2[31:0]
+    73/78: $0\reg_op1[31:0]
+    74/78: $0\reg_next_pc[31:0]
+    75/78: $0\reg_pc[31:0]
+    76/78: $0\count_instr[63:0]
+    77/78: $0\eoi[31:0]
+    78/78: $0\pcpi_valid[0:0]
+Creating decoders for process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1348$878'.
+Creating decoders for process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1337$869'.
+     1/3: $1$memwr$\cpuregs$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1344$402_EN[31:0]$877
+     2/3: $1$memwr$\cpuregs$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1344$402_DATA[31:0]$876
+     3/3: $1$memwr$\cpuregs$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1344$402_ADDR[4:0]$875
+Creating decoders for process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1309$857'.
+     1/4: $2\cpuregs_write[0:0]
+     2/4: $2\cpuregs_wrdata[31:0]
+     3/4: $1\cpuregs_wrdata[31:0]
+     4/4: $1\cpuregs_write[0:0]
+Creating decoders for process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1295$852'.
+     1/2: $2\clear_prefetched_high_word[0:0]
+     2/2: $1\clear_prefetched_high_word[0:0]
+Creating decoders for process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1293$851'.
+Creating decoders for process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1249$829'.
+     1/2: $1\alu_out[31:0]
+     2/2: $1\alu_out_0[0:0]
+Creating decoders for process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1186$817'.
+     1/8: $8\dbg_ascii_state[127:0]
+     2/8: $7\dbg_ascii_state[127:0]
+     3/8: $6\dbg_ascii_state[127:0]
+     4/8: $5\dbg_ascii_state[127:0]
+     5/8: $4\dbg_ascii_state[127:0]
+     6/8: $3\dbg_ascii_state[127:0]
+     7/8: $2\dbg_ascii_state[127:0]
+     8/8: $1\dbg_ascii_state[127:0]
+Creating decoders for process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+     1/77: $0\decoded_rs1[4:0] [4]
+     2/77: $0\decoded_imm_j[31:0] [10]
+     3/77: $0\decoded_imm_j[31:0] [7]
+     4/77: $0\decoded_imm_j[31:0] [6]
+     5/77: $0\decoded_imm_j[31:0] [3:1]
+     6/77: $0\decoded_imm_j[31:0] [5]
+     7/77: $0\decoded_imm_j[31:0] [9:8]
+     8/77: $0\decoded_imm_j[31:0] [31:20]
+     9/77: $0\decoded_imm_j[31:0] [4]
+    10/77: $0\decoded_imm_j[31:0] [11]
+    11/77: $0\decoded_imm_j[31:0] [0]
+    12/77: $0\decoded_rs1[4:0] [3:0]
+    13/77: $0\is_lui_auipc_jal_jalr_addi_add_sub[0:0]
+    14/77: $0\is_alu_reg_reg[0:0]
+    15/77: $0\is_alu_reg_imm[0:0]
+    16/77: $0\is_beq_bne_blt_bge_bltu_bgeu[0:0]
+    17/77: $0\is_sll_srl_sra[0:0]
+    18/77: $0\is_sb_sh_sw[0:0]
+    19/77: $0\is_jalr_addi_slti_sltiu_xori_ori_andi[0:0]
+    20/77: $0\is_slli_srli_srai[0:0]
+    21/77: $0\is_lb_lh_lw_lbu_lhu[0:0]
+    22/77: $0\compressed_instr[0:0]
+    23/77: $0\is_compare[0:0]
+    24/77: $0\decoded_imm[31:0]
+    25/77: $0\decoded_rs2[4:0]
+    26/77: $0\decoded_imm_j[31:0] [19:12]
+    27/77: $0\decoded_rd[4:0]
+    28/77: $0\instr_timer[0:0]
+    29/77: $0\instr_waitirq[0:0]
+    30/77: $0\instr_maskirq[0:0]
+    31/77: $0\instr_retirq[0:0]
+    32/77: $0\instr_setq[0:0]
+    33/77: $0\instr_getq[0:0]
+    34/77: $0\instr_fence[0:0]
+    35/77: $0\instr_ecall_ebreak[0:0]
+    36/77: $0\instr_rdinstrh[0:0]
+    37/77: $0\instr_rdinstr[0:0]
+    38/77: $0\instr_rdcycleh[0:0]
+    39/77: $0\instr_rdcycle[0:0]
+    40/77: $0\instr_and[0:0]
+    41/77: $0\instr_or[0:0]
+    42/77: $0\instr_sra[0:0]
+    43/77: $0\instr_srl[0:0]
+    44/77: $0\instr_xor[0:0]
+    45/77: $0\instr_sltu[0:0]
+    46/77: $0\instr_slt[0:0]
+    47/77: $0\instr_sll[0:0]
+    48/77: $0\instr_sub[0:0]
+    49/77: $0\instr_add[0:0]
+    50/77: $0\instr_srai[0:0]
+    51/77: $0\instr_srli[0:0]
+    52/77: $0\instr_slli[0:0]
+    53/77: $0\instr_andi[0:0]
+    54/77: $0\instr_ori[0:0]
+    55/77: $0\instr_xori[0:0]
+    56/77: $0\instr_sltiu[0:0]
+    57/77: $0\instr_slti[0:0]
+    58/77: $0\instr_addi[0:0]
+    59/77: $0\instr_sw[0:0]
+    60/77: $0\instr_sh[0:0]
+    61/77: $0\instr_sb[0:0]
+    62/77: $0\instr_lhu[0:0]
+    63/77: $0\instr_lbu[0:0]
+    64/77: $0\instr_lw[0:0]
+    65/77: $0\instr_lh[0:0]
+    66/77: $0\instr_lb[0:0]
+    67/77: $0\instr_bgeu[0:0]
+    68/77: $0\instr_bltu[0:0]
+    69/77: $0\instr_bge[0:0]
+    70/77: $0\instr_blt[0:0]
+    71/77: $0\instr_bne[0:0]
+    72/77: $0\instr_beq[0:0]
+    73/77: $0\instr_jalr[0:0]
+    74/77: $0\instr_jal[0:0]
+    75/77: $0\instr_auipc[0:0]
+    76/77: $0\instr_lui[0:0]
+    77/77: $0\pcpi_insn[31:0]
+Creating decoders for process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:809$552'.
+     1/13: $3\dbg_insn_opcode[31:0]
+     2/13: $2\dbg_insn_rd[4:0]
+     3/13: $2\dbg_insn_rs2[4:0]
+     4/13: $2\dbg_insn_rs1[4:0]
+     5/13: $2\dbg_insn_opcode[31:0]
+     6/13: $2\dbg_insn_imm[31:0]
+     7/13: $2\dbg_ascii_instr[63:0]
+     8/13: $1\dbg_insn_rd[4:0]
+     9/13: $1\dbg_insn_rs2[4:0]
+    10/13: $1\dbg_insn_rs1[4:0]
+    11/13: $1\dbg_insn_imm[31:0]
+    12/13: $1\dbg_ascii_instr[63:0]
+    13/13: $1\dbg_insn_opcode[31:0]
+Creating decoders for process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:778$548'.
+     1/8: $0\cached_insn_rd[4:0]
+     2/8: $0\cached_insn_rs2[4:0]
+     3/8: $0\cached_insn_rs1[4:0]
+     4/8: $0\cached_insn_opcode[31:0]
+     5/8: $0\cached_insn_imm[31:0]
+     6/8: $0\cached_ascii_instr[63:0]
+     7/8: $0\dbg_valid_insn[0:0]
+     8/8: $0\dbg_insn_addr[31:0]
+Creating decoders for process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:701$547'.
+     1/48: $48\new_ascii_instr[63:0]
+     2/48: $47\new_ascii_instr[63:0]
+     3/48: $46\new_ascii_instr[63:0]
+     4/48: $45\new_ascii_instr[63:0]
+     5/48: $44\new_ascii_instr[63:0]
+     6/48: $43\new_ascii_instr[63:0]
+     7/48: $42\new_ascii_instr[63:0]
+     8/48: $41\new_ascii_instr[63:0]
+     9/48: $40\new_ascii_instr[63:0]
+    10/48: $39\new_ascii_instr[63:0]
+    11/48: $38\new_ascii_instr[63:0]
+    12/48: $37\new_ascii_instr[63:0]
+    13/48: $36\new_ascii_instr[63:0]
+    14/48: $35\new_ascii_instr[63:0]
+    15/48: $34\new_ascii_instr[63:0]
+    16/48: $33\new_ascii_instr[63:0]
+    17/48: $32\new_ascii_instr[63:0]
+    18/48: $31\new_ascii_instr[63:0]
+    19/48: $30\new_ascii_instr[63:0]
+    20/48: $29\new_ascii_instr[63:0]
+    21/48: $28\new_ascii_instr[63:0]
+    22/48: $27\new_ascii_instr[63:0]
+    23/48: $26\new_ascii_instr[63:0]
+    24/48: $25\new_ascii_instr[63:0]
+    25/48: $24\new_ascii_instr[63:0]
+    26/48: $23\new_ascii_instr[63:0]
+    27/48: $22\new_ascii_instr[63:0]
+    28/48: $21\new_ascii_instr[63:0]
+    29/48: $20\new_ascii_instr[63:0]
+    30/48: $19\new_ascii_instr[63:0]
+    31/48: $18\new_ascii_instr[63:0]
+    32/48: $17\new_ascii_instr[63:0]
+    33/48: $16\new_ascii_instr[63:0]
+    34/48: $15\new_ascii_instr[63:0]
+    35/48: $14\new_ascii_instr[63:0]
+    36/48: $13\new_ascii_instr[63:0]
+    37/48: $12\new_ascii_instr[63:0]
+    38/48: $11\new_ascii_instr[63:0]
+    39/48: $10\new_ascii_instr[63:0]
+    40/48: $9\new_ascii_instr[63:0]
+    41/48: $8\new_ascii_instr[63:0]
+    42/48: $7\new_ascii_instr[63:0]
+    43/48: $6\new_ascii_instr[63:0]
+    44/48: $5\new_ascii_instr[63:0]
+    45/48: $4\new_ascii_instr[63:0]
+    46/48: $3\new_ascii_instr[63:0]
+    47/48: $2\new_ascii_instr[63:0]
+    48/48: $1\new_ascii_instr[63:0]
+Creating decoders for process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:565$523'.
+     1/9: $0\mem_16bit_buffer[15:0]
+     2/9: $0\prefetched_high_word[0:0]
+     3/9: $0\mem_la_secondword[0:0]
+     4/9: $0\mem_state[1:0]
+     5/9: $0\mem_wstrb[3:0]
+     6/9: $0\mem_wdata[31:0]
+     7/9: $0\mem_addr[31:0]
+     8/9: $0\mem_instr[0:0]
+     9/9: $0\mem_valid[0:0]
+Creating decoders for process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1239$1062'.
+Creating decoders for process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:430$485'.
+     1/9: $0\mem_rdata_q[31:0] [31]
+     2/9: $0\mem_rdata_q[31:0] [7]
+     3/9: $0\mem_rdata_q[31:0] [24:20]
+     4/9: $0\mem_rdata_q[31:0] [19:15]
+     5/9: $0\mem_rdata_q[31:0] [6:0]
+     6/9: $0\mem_rdata_q[31:0] [14:12]
+     7/9: $0\mem_rdata_q[31:0] [11:8]
+     8/9: $0\mem_rdata_q[31:0] [30:25]
+     9/9: $0\next_insn_opcode[31:0]
+Creating decoders for process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:401$482'.
+     1/5: $3\mem_rdata_word[31:0]
+     2/5: $2\mem_rdata_word[31:0]
+     3/5: $1\mem_rdata_word[31:0]
+     4/5: $1\mem_la_wstrb[3:0]
+     5/5: $1\mem_la_wdata[31:0]
+Creating decoders for process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:390$477'.
+     1/2: $0\last_mem_valid[0:0]
+     2/2: $0\mem_la_firstword_reg[0:0]
+Creating decoders for process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:325$403'.
+     1/2: $1\pcpi_int_rd[31:0]
+     2/2: $1\pcpi_int_wr[0:0]
+Creating decoders for process `\axi_lite_interconnect.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/axi_lite_interconnect.v:59$334'.
+     1/4: $0\rd_sel_r[2:0]
+     2/4: $0\rd_active[0:0]
+     3/4: $0\wr_sel_r[2:0]
+     4/4: $0\wr_active[0:0]
+Creating decoders for process `$paramod\rom\MEM_DEPTH=s32'00000000000000000000100000000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/rom.v:68$323'.
+     1/5: $0\r_valid_r[0:0]
+     2/5: $0\r_data_r[31:0]
+     3/5: $0\b_vld[0:0]
+     4/5: $0\w_got[0:0]
+     5/5: $0\aw_got[0:0]
+
+14.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\rom_lut.\data' from process `\rom_lut.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/rom_lut.v:5$1097'.
+No latch inferred for signal `\axi_decoder.\sel' from process `\axi_decoder.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/axi_decoder.v:5$1074'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\cpuregs_rs1' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1348$878'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\cpuregs_rs2' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1348$878'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\decoded_rs' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1348$878'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\cpuregs_write' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1309$857'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\cpuregs_wrdata' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1309$857'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\clear_prefetched_high_word' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1295$852'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\alu_out' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1249$829'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\alu_out_0' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1249$829'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\dbg_ascii_state' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1186$817'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\dbg_insn_opcode' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:809$552'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\dbg_ascii_instr' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:809$552'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\dbg_insn_imm' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:809$552'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\dbg_insn_rs1' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:809$552'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\dbg_insn_rs2' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:809$552'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\dbg_insn_rd' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:809$552'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\new_ascii_instr' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:701$547'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\alu_add_sub' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1239$1062'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\alu_shl' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1239$1062'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\alu_shr' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1239$1062'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\alu_eq' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1239$1062'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\alu_ltu' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1239$1062'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\alu_lts' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1239$1062'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\mem_la_wdata' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:401$482'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\mem_la_wstrb' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:401$482'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\mem_rdata_word' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:401$482'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\pcpi_int_wr' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:325$403'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\pcpi_int_rd' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:325$403'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\pcpi_int_wait' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:325$403'.
+No latch inferred for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\pcpi_int_ready' from process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:325$403'.
+
+14.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\top.\b_state' using process `\top.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/top.v:83$6'.
+  created $dff cell `$procdff$4837' with positive edge clock.
+Creating register for signal `\top.\m_axi_awaddr' using process `\top.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/top.v:83$6'.
+  created $dff cell `$procdff$4838' with positive edge clock.
+Creating register for signal `\top.\m_axi_awvalid' using process `\top.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/top.v:83$6'.
+  created $dff cell `$procdff$4839' with positive edge clock.
+Creating register for signal `\top.\m_axi_wdata' using process `\top.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/top.v:83$6'.
+  created $dff cell `$procdff$4840' with positive edge clock.
+Creating register for signal `\top.\m_axi_wstrb_r' using process `\top.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/top.v:83$6'.
+  created $dff cell `$procdff$4841' with positive edge clock.
+Creating register for signal `\top.\m_axi_wvalid' using process `\top.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/top.v:83$6'.
+  created $dff cell `$procdff$4842' with positive edge clock.
+Creating register for signal `\top.\m_axi_bready' using process `\top.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/top.v:83$6'.
+  created $dff cell `$procdff$4843' with positive edge clock.
+Creating register for signal `\top.\m_axi_araddr' using process `\top.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/top.v:83$6'.
+  created $dff cell `$procdff$4844' with positive edge clock.
+Creating register for signal `\top.\m_axi_arvalid' using process `\top.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/top.v:83$6'.
+  created $dff cell `$procdff$4845' with positive edge clock.
+Creating register for signal `\top.\m_axi_rready' using process `\top.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/top.v:83$6'.
+  created $dff cell `$procdff$4846' with positive edge clock.
+Creating register for signal `\top.\ready_r' using process `\top.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/top.v:83$6'.
+  created $dff cell `$procdff$4847' with positive edge clock.
+Creating register for signal `\top.\rdata_r' using process `\top.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/top.v:83$6'.
+  created $dff cell `$procdff$4848' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.\aw_got' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_axi.v:90$38'.
+  created $dff cell `$procdff$4849' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.\w_got' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_axi.v:90$38'.
+  created $dff cell `$procdff$4850' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.\aw_addr_r' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_axi.v:90$38'.
+  created $dff cell `$procdff$4851' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.\w_byte' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_axi.v:90$38'.
+  created $dff cell `$procdff$4852' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.\b_vld' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_axi.v:90$38'.
+  created $dff cell `$procdff$4853' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.\buf_data' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_axi.v:90$38'.
+  created $dff cell `$procdff$4854' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.\buf_valid' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_axi.v:90$38'.
+  created $dff cell `$procdff$4855' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.\tx_data' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_axi.v:90$38'.
+  created $dff cell `$procdff$4856' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.\tx_valid' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_axi.v:90$38'.
+  created $dff cell `$procdff$4857' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.\rx_buf_data' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_axi.v:90$38'.
+  created $dff cell `$procdff$4858' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.\rx_buf_valid' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_axi.v:90$38'.
+  created $dff cell `$procdff$4859' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.\r_vld' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_axi.v:90$38'.
+  created $dff cell `$procdff$4860' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.\r_data' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_axi.v:90$38'.
+  created $dff cell `$procdff$4861' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.\i' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4862' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.\aw_got' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4863' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.\w_got' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4864' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.\aw_addr_r' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4865' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.\b_vld' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4866' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.\r_vld' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4867' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.\w_data_r' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4868' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.\w_strb_r' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4869' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.\r_data_r' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4870' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$55_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4871' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$56_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4872' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$57_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4873' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$58_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4874' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$59_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4875' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$60_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4876' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$61_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4877' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$62_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4878' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$63_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4879' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$64_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4880' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$65_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4881' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$66_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4882' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$67_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4883' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$68_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4884' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$69_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4885' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$70_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4886' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$71_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4887' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$72_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4888' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$73_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4889' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$74_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4890' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$75_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4891' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$76_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4892' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$77_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4893' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$78_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4894' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$79_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4895' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$80_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4896' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$81_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4897' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$82_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4898' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$83_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4899' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$84_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4900' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$85_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4901' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$86_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4902' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$87_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4903' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$88_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4904' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$89_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4905' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$90_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4906' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$91_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4907' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$92_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4908' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$93_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4909' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$94_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4910' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$95_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4911' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$96_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4912' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$97_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4913' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$98_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4914' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$99_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4915' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$100_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4916' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$101_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4917' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$102_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4918' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$103_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4919' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$104_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4920' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$105_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4921' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$106_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4922' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$107_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4923' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$108_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4924' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$109_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4925' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$110_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4926' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$111_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4927' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$112_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4928' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$113_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4929' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$114_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4930' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$115_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4931' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$116_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4932' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$117_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4933' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:58$118_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4934' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:73$119_ADDR' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4935' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:73$119_DATA' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4936' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:73$119_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4937' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:74$120_ADDR' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4938' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:74$120_DATA' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4939' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:74$120_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4940' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:75$121_ADDR' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4941' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:75$121_DATA' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4942' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:75$121_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4943' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:76$122_ADDR' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4944' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:76$122_DATA' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4945' with positive edge clock.
+Creating register for signal `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$memwr$\mem$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:76$122_EN' using process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+  created $dff cell `$procdff$4946' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_tx.\tx' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_tx.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_tx.v:27$1088'.
+  created $dff cell `$procdff$4947' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_tx.\state' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_tx.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_tx.v:27$1088'.
+  created $dff cell `$procdff$4948' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_tx.\clk_cnt' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_tx.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_tx.v:27$1088'.
+  created $dff cell `$procdff$4949' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_tx.\bit_cnt' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_tx.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_tx.v:27$1088'.
+  created $dff cell `$procdff$4950' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_tx.\shift_reg' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_tx.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_tx.v:27$1088'.
+  created $dff cell `$procdff$4951' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.\data_out' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_rx.v:41$1076'.
+  created $dff cell `$procdff$4952' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.\data_valid' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_rx.v:41$1076'.
+  created $dff cell `$procdff$4953' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.\state' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_rx.v:41$1076'.
+  created $dff cell `$procdff$4954' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.\clk_cnt' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_rx.v:41$1076'.
+  created $dff cell `$procdff$4955' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.\bit_cnt' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_rx.v:41$1076'.
+  created $dff cell `$procdff$4956' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.\shift_reg' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_rx.v:41$1076'.
+  created $dff cell `$procdff$4957' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.\rx_sync0' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_rx.v:26$1075'.
+  created $dff cell `$procdff$4958' with positive edge clock.
+Creating register for signal `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.\rx_sync1' using process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_rx.v:26$1075'.
+  created $dff cell `$procdff$4959' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\trap' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4960' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\pcpi_valid' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4961' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\eoi' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4962' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\trace_valid' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4963' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\trace_data' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4964' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\count_cycle' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4965' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\count_instr' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4966' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\reg_pc' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4967' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\reg_next_pc' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4968' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\reg_op1' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4969' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\reg_op2' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4970' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\reg_out' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4971' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\reg_sh' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4972' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\irq_delay' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4973' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\irq_active' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4974' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\irq_mask' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4975' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\irq_pending' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4976' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\timer' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4977' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\mem_wordsize' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4978' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\mem_do_prefetch' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4979' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\mem_do_rinst' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4980' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\mem_do_rdata' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4981' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\mem_do_wdata' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4982' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\decoder_trigger' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4983' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\decoder_trigger_q' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4984' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\decoder_pseudo_trigger' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4985' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\decoder_pseudo_trigger_q' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4986' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\dbg_rs1val' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4987' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\dbg_rs2val' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4988' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\dbg_rs1val_valid' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4989' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\dbg_rs2val_valid' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4990' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\cpu_state' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4991' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\irq_state' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4992' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\set_mem_do_rinst' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4993' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\set_mem_do_rdata' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4994' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\set_mem_do_wdata' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4995' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\latched_store' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4996' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\latched_stalu' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4997' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\latched_branch' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4998' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\latched_compr' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$4999' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\latched_trace' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$5000' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\latched_is_lu' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$5001' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\latched_is_lh' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$5002' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\latched_is_lb' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$5003' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\latched_rd' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$5004' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\current_pc' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$5005' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\pcpi_timeout' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$5006' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\next_irq_pending' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$5007' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\do_waitirq' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$5008' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\alu_out_q' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$5009' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\alu_out_0_q' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$5010' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\alu_wait' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$5011' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\alu_wait_2' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+  created $dff cell `$procdff$5012' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$memwr$\cpuregs$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1344$402_ADDR' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1337$869'.
+  created $dff cell `$procdff$5013' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$memwr$\cpuregs$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1344$402_DATA' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1337$869'.
+  created $dff cell `$procdff$5014' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$memwr$\cpuregs$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1344$402_EN' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1337$869'.
+  created $dff cell `$procdff$5015' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\clear_prefetched_high_word_q' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1293$851'.
+  created $dff cell `$procdff$5016' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\pcpi_insn' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5017' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_lui' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5018' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_auipc' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5019' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_jal' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5020' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_jalr' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5021' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_beq' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5022' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_bne' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5023' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_blt' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5024' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_bge' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5025' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_bltu' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5026' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_bgeu' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5027' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_lb' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5028' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_lh' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5029' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_lw' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5030' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_lbu' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5031' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_lhu' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5032' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_sb' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5033' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_sh' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5034' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_sw' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5035' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_addi' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5036' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_slti' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5037' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_sltiu' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5038' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_xori' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5039' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_ori' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5040' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_andi' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5041' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_slli' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5042' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_srli' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5043' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_srai' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5044' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_add' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5045' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_sub' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5046' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_sll' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5047' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_slt' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5048' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_sltu' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5049' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_xor' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5050' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_srl' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5051' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_sra' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5052' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_or' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5053' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_and' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5054' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_rdcycle' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5055' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_rdcycleh' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5056' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_rdinstr' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5057' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_rdinstrh' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5058' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_ecall_ebreak' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5059' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_fence' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5060' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_getq' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5061' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_setq' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5062' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_retirq' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5063' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_maskirq' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5064' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_waitirq' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5065' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\instr_timer' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5066' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\decoded_rd' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5067' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\decoded_rs1' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5068' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\decoded_rs2' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5069' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\decoded_imm' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5070' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\decoded_imm_j' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5071' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\compressed_instr' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5072' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\is_lui_auipc_jal' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5073' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\is_lb_lh_lw_lbu_lhu' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5074' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\is_slli_srli_srai' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5075' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\is_jalr_addi_slti_sltiu_xori_ori_andi' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5076' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\is_sb_sh_sw' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5077' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\is_sll_srl_sra' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5078' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\is_lui_auipc_jal_jalr_addi_add_sub' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5079' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\is_slti_blt_slt' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5080' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\is_sltiu_bltu_sltu' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5081' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\is_beq_bne_blt_bge_bltu_bgeu' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5082' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\is_lbu_lhu_lw' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5083' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\is_alu_reg_imm' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5084' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\is_alu_reg_reg' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5085' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\is_compare' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+  created $dff cell `$procdff$5086' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\dbg_insn_addr' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:778$548'.
+  created $dff cell `$procdff$5087' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\q_ascii_instr' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:778$548'.
+  created $dff cell `$procdff$5088' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\q_insn_imm' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:778$548'.
+  created $dff cell `$procdff$5089' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\q_insn_opcode' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:778$548'.
+  created $dff cell `$procdff$5090' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\q_insn_rs1' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:778$548'.
+  created $dff cell `$procdff$5091' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\q_insn_rs2' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:778$548'.
+  created $dff cell `$procdff$5092' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\q_insn_rd' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:778$548'.
+  created $dff cell `$procdff$5093' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\dbg_next' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:778$548'.
+  created $dff cell `$procdff$5094' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\dbg_valid_insn' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:778$548'.
+  created $dff cell `$procdff$5095' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\cached_ascii_instr' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:778$548'.
+  created $dff cell `$procdff$5096' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\cached_insn_imm' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:778$548'.
+  created $dff cell `$procdff$5097' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\cached_insn_opcode' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:778$548'.
+  created $dff cell `$procdff$5098' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\cached_insn_rs1' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:778$548'.
+  created $dff cell `$procdff$5099' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\cached_insn_rs2' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:778$548'.
+  created $dff cell `$procdff$5100' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\cached_insn_rd' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:778$548'.
+  created $dff cell `$procdff$5101' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\mem_valid' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:565$523'.
+  created $dff cell `$procdff$5102' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\mem_instr' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:565$523'.
+  created $dff cell `$procdff$5103' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\mem_addr' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:565$523'.
+  created $dff cell `$procdff$5104' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\mem_wdata' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:565$523'.
+  created $dff cell `$procdff$5105' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\mem_wstrb' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:565$523'.
+  created $dff cell `$procdff$5106' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\mem_state' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:565$523'.
+  created $dff cell `$procdff$5107' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\mem_la_secondword' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:565$523'.
+  created $dff cell `$procdff$5108' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\prefetched_high_word' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:565$523'.
+  created $dff cell `$procdff$5109' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\mem_16bit_buffer' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:565$523'.
+  created $dff cell `$procdff$5110' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\next_insn_opcode' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:430$485'.
+  created $dff cell `$procdff$5111' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\mem_rdata_q' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:430$485'.
+  created $dff cell `$procdff$5112' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\mem_la_firstword_reg' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:390$477'.
+  created $dff cell `$procdff$5113' with positive edge clock.
+Creating register for signal `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.\last_mem_valid' using process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:390$477'.
+  created $dff cell `$procdff$5114' with positive edge clock.
+Creating register for signal `\axi_lite_interconnect.\wr_active' using process `\axi_lite_interconnect.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/axi_lite_interconnect.v:59$334'.
+  created $dff cell `$procdff$5115' with positive edge clock.
+Creating register for signal `\axi_lite_interconnect.\wr_sel_r' using process `\axi_lite_interconnect.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/axi_lite_interconnect.v:59$334'.
+  created $dff cell `$procdff$5116' with positive edge clock.
+Creating register for signal `\axi_lite_interconnect.\rd_active' using process `\axi_lite_interconnect.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/axi_lite_interconnect.v:59$334'.
+  created $dff cell `$procdff$5117' with positive edge clock.
+Creating register for signal `\axi_lite_interconnect.\rd_sel_r' using process `\axi_lite_interconnect.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/axi_lite_interconnect.v:59$334'.
+  created $dff cell `$procdff$5118' with positive edge clock.
+Creating register for signal `$paramod\rom\MEM_DEPTH=s32'00000000000000000000100000000000.\aw_got' using process `$paramod\rom\MEM_DEPTH=s32'00000000000000000000100000000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/rom.v:68$323'.
+  created $dff cell `$procdff$5119' with positive edge clock.
+Creating register for signal `$paramod\rom\MEM_DEPTH=s32'00000000000000000000100000000000.\w_got' using process `$paramod\rom\MEM_DEPTH=s32'00000000000000000000100000000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/rom.v:68$323'.
+  created $dff cell `$procdff$5120' with positive edge clock.
+Creating register for signal `$paramod\rom\MEM_DEPTH=s32'00000000000000000000100000000000.\b_vld' using process `$paramod\rom\MEM_DEPTH=s32'00000000000000000000100000000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/rom.v:68$323'.
+  created $dff cell `$procdff$5121' with positive edge clock.
+Creating register for signal `$paramod\rom\MEM_DEPTH=s32'00000000000000000000100000000000.\r_data_r' using process `$paramod\rom\MEM_DEPTH=s32'00000000000000000000100000000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/rom.v:68$323'.
+  created $dff cell `$procdff$5122' with positive edge clock.
+Creating register for signal `$paramod\rom\MEM_DEPTH=s32'00000000000000000000100000000000.\r_valid_r' using process `$paramod\rom\MEM_DEPTH=s32'00000000000000000000100000000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/rom.v:68$323'.
+  created $dff cell `$procdff$5123' with positive edge clock.
+
+14.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+14.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 11 empty switches in `\top.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/top.v:83$6'.
+Removing empty process `top.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/top.v:83$6'.
+Found and cleaned up 15 empty switches in `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_axi.v:90$38'.
+Removing empty process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_axi.v:90$38'.
+Found and cleaned up 11 empty switches in `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+Removing empty process `$paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/sram.v:47$130'.
+Found and cleaned up 1 empty switch in `\rom_lut.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/rom_lut.v:5$1097'.
+Removing empty process `rom_lut.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/rom_lut.v:5$1097'.
+Found and cleaned up 7 empty switches in `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_tx.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_tx.v:27$1088'.
+Removing empty process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_tx.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_tx.v:27$1088'.
+Found and cleaned up 9 empty switches in `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_rx.v:41$1076'.
+Removing empty process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_rx.v:41$1076'.
+Found and cleaned up 1 empty switch in `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_rx.v:26$1075'.
+Removing empty process `$paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/uart_rx.v:26$1075'.
+Found and cleaned up 1 empty switch in `\axi_decoder.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/axi_decoder.v:5$1074'.
+Removing empty process `axi_decoder.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/axi_decoder.v:5$1074'.
+Found and cleaned up 53 empty switches in `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+Removing empty process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1402$894'.
+Removing empty process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1348$878'.
+Found and cleaned up 1 empty switch in `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1337$869'.
+Removing empty process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1337$869'.
+Found and cleaned up 2 empty switches in `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1309$857'.
+Removing empty process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1309$857'.
+Found and cleaned up 2 empty switches in `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1295$852'.
+Removing empty process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1295$852'.
+Removing empty process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1293$851'.
+Found and cleaned up 2 empty switches in `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1249$829'.
+Removing empty process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1249$829'.
+Found and cleaned up 8 empty switches in `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1186$817'.
+Removing empty process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1186$817'.
+Found and cleaned up 22 empty switches in `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+Removing empty process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:858$554'.
+Found and cleaned up 3 empty switches in `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:809$552'.
+Removing empty process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:809$552'.
+Found and cleaned up 5 empty switches in `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:778$548'.
+Removing empty process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:778$548'.
+Found and cleaned up 48 empty switches in `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:701$547'.
+Removing empty process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:701$547'.
+Found and cleaned up 16 empty switches in `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:565$523'.
+Removing empty process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:565$523'.
+Removing empty process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:1239$1062'.
+Found and cleaned up 19 empty switches in `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:430$485'.
+Removing empty process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:430$485'.
+Found and cleaned up 3 empty switches in `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:401$482'.
+Removing empty process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:401$482'.
+Found and cleaned up 2 empty switches in `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:390$477'.
+Removing empty process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:390$477'.
+Found and cleaned up 1 empty switch in `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:325$403'.
+Removing empty process `$paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/picorv32.v:325$403'.
+Found and cleaned up 5 empty switches in `\axi_lite_interconnect.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/axi_lite_interconnect.v:59$334'.
+Removing empty process `axi_lite_interconnect.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/axi_lite_interconnect.v:59$334'.
+Found and cleaned up 7 empty switches in `$paramod\rom\MEM_DEPTH=s32'00000000000000000000100000000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/rom.v:68$323'.
+Removing empty process `$paramod\rom\MEM_DEPTH=s32'00000000000000000000100000000000.$proc$/home/vboxuser/picorv32_soc/librelane_top/src/rom.v:68$323'.
+Cleaned up 255 empty switches.
+
+14.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~9 debug messages>
+Optimizing module $paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.
+<suppressed ~1 debug messages>
+Optimizing module $paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.
+Optimizing module rom_lut.
+<suppressed ~1 debug messages>
+Optimizing module $paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_tx.
+<suppressed ~6 debug messages>
+Optimizing module $paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.
+<suppressed ~5 debug messages>
+Optimizing module axi_decoder.
+Optimizing module $paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.
+<suppressed ~827 debug messages>
+Optimizing module axi_lite_interconnect.
+Optimizing module $paramod\rom\MEM_DEPTH=s32'00000000000000000000100000000000.
+
+15. Executing FLATTEN pass (flatten design).
+Deleting now unused module $paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_axi.
+Deleting now unused module $paramod\sram\MEM_DEPTH=s32'00000000000000000000000001000000.
+Deleting now unused module rom_lut.
+Deleting now unused module $paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_tx.
+Deleting now unused module $paramod$d40569e2e5029e2dde4c9be19ab6c750b8104d07\uart_rx.
+Deleting now unused module axi_decoder.
+Deleting now unused module $paramod$6723a39116c671a74d8fd237c320103a4a389ac5\picorv32.
+Deleting now unused module axi_lite_interconnect.
+Deleting now unused module $paramod\rom\MEM_DEPTH=s32'00000000000000000000100000000000.
+<suppressed ~10 debug messages>
+
+16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 824 unused cells and 3103 unused wires.
+<suppressed ~1104 debug messages>

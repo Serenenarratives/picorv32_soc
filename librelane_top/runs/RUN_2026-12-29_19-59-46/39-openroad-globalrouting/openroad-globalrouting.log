@@ -1,0 +1,76 @@
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/home/vboxuser/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading OpenROAD database at '/home/vboxuser/picorv32_soc/librelane_top/runs/RUN_2026-12-29_19-59-46/37-openroad-resizertimingpostcts/top.odb'…
+Reading design constraints file at '/home/vboxuser/picorv32_soc/librelane_top/top.sdc'…
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
+[INFO] Setting signal min routing layer to: met1 and clock min routing layer to met1. 
+[INFO] Setting signal max routing layer to: met4 and clock max routing layer to met4. 
++ global_route -congestion_iterations 50 -verbose
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met4
+[INFO GRT-0022] Global adjustment: 30%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 0.6150
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 57078
+[INFO GRT-0019] Found 492 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 26
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal     299101        199031          33.46%
+met2       Vertical       302788        201386          33.49%
+met3       Horizontal     207571        142573          31.31%
+met4       Vertical       151039         90823          39.87%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove overflow.
+[INFO GRT-0102] Start extra iteration 1/50
+[INFO GRT-0102] Start extra iteration 2/50
+[INFO GRT-0102] Start extra iteration 3/50
+[INFO GRT-0102] Start extra iteration 4/50
+[INFO GRT-0197] Via related to pin nodes: 150520
+[INFO GRT-0198] Via related Steiner nodes: 4746
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 198834
+[INFO GRT-0112] Final usage 3D: 806929
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1            199031         74394           37.38%             0 /  0 /  0
+met2            201386         81528           40.48%             0 /  0 /  0
+met3            142573         30195           21.18%             0 /  0 /  0
+met4             90823         24310           26.77%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total           633813        210427           33.20%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 1929847 um
+[INFO GRT-0014] Routed nets: 26127
+[INFO GRT-0303] Global routing runtime = 00:00:05
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               718    2695.08
+  Tap cell                              13718   17163.96
+  Buffer                                 3168   12687.17
+  Clock buffer                            720    9643.00
+  Timing Repair Buffer                   3455   35192.50
+  Inverter                                829    3116.74
+  Clock inverter                          161    2113.28
+  Sequential cell                        4062   86400.36
+  Multi-Input combinational cell        14122  124742.14
+  Total                                 40953  293754.23
+Writing OpenROAD database to '/home/vboxuser/picorv32_soc/librelane_top/runs/RUN_2026-12-29_19-59-46/39-openroad-globalrouting/top.odb'…
+Writing layout to '/home/vboxuser/picorv32_soc/librelane_top/runs/RUN_2026-12-29_19-59-46/39-openroad-globalrouting/top.def'…

@@ -1,0 +1,53 @@
+189. Printing statistics.
+
+=== top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     9805 wires
+    14463 wire bits
+      253 public wires
+     4354 public wire bits
+        4 ports
+        4 port bits
+    14129 cells
+     1705   $_ANDNOT_
+      439   $_AND_
+     1240   $_DFFE_PP_
+      103   $_DFF_P_
+     4998   $_MUX_
+      270   $_NAND_
+      225   $_NOR_
+      159   $_NOT_
+      191   $_ORNOT_
+     1575   $_OR_
+     2082   $_SDFFCE_PN0P_
+        1   $_SDFFCE_PP0P_
+      490   $_SDFFE_PP0P_
+        8   $_SDFFE_PP1P_
+        2   $_SDFF_PN1_
+      127   $_SDFF_PP0_
+        9   $_SDFF_PP1_
+      111   $_XNOR_
+      394   $_XOR_
+
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_DFFE_PP_ is unknown!
+   Area for cell type $_DFF_P_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_SDFFCE_PN0P_ is unknown!
+   Area for cell type $_SDFFCE_PP0P_ is unknown!
+   Area for cell type $_SDFFE_PP0P_ is unknown!
+   Area for cell type $_SDFFE_PP1P_ is unknown!
+   Area for cell type $_SDFF_PN1_ is unknown!
+   Area for cell type $_SDFF_PP0_ is unknown!
+   Area for cell type $_SDFF_PP1_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+

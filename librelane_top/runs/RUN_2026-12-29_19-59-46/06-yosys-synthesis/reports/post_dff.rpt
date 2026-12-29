@@ -1,0 +1,40 @@
+195. Printing statistics.
+
+=== top ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+    16345        - wires
+    21003        - wire bits
+      253        - public wires
+     4354        - public wire bits
+        4        - ports
+        4        - port bits
+    20669 8.64E+04 cells
+     1705        -   $_ANDNOT_
+      439        -   $_AND_
+    11538        -   $_MUX_
+      270        -   $_NAND_
+      225        -   $_NOR_
+      159        -   $_NOT_
+      191        -   $_ORNOT_
+     1575        -   $_OR_
+      111        -   $_XNOR_
+      394        -   $_XOR_
+     4062 8.64E+04   sky130_fd_sc_hd__dfxtp_2
+
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+
+   Chip area for module '\top': 86400.364800
+     of which used for sequential elements: 86400.364800 (100.00%)
+
