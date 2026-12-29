@@ -1,5 +1,17 @@
 # PicoRV32 RISC-V SoC Subsystem (RTL-to-GDSII on SkyWater 130nm)
 
+![ISA](https://img.shields.io/badge/ISA-RISC--V%20RV32I-blue)
+![Bus](https://img.shields.io/badge/Bus-AXI4--Lite-informational)
+![PDK](https://img.shields.io/badge/PDK-SkyWater%20130nm-orange)
+![Signoff](https://img.shields.io/badge/DRC%20%2F%20LVS-0%20Errors-brightgreen)
+
+An end-to-end **RISC-V System-on-Chip (SoC)** built from bare-metal C/Assembly firmware and ASIC-clean Verilog RTL to a DRC/LVS-clean **SkyWater 130nm (`sky130A`) GDSII** layout using a 100% open-source EDA flow (**RISC-V GCC, Icarus Verilog, GTKWave, Yosys, LibreLane, OpenROAD, OpenSTA, Magic, Netgen, and KLayout**).
+
+<!-- Replace with your native KLayout screenshot (File -> Screenshot) -->
+<p align="center">
+  <img src="docs/top_gds.png" alt="SkyWater 130nm GDSII Layout of PicoRV32 SoC" width="600"/>
+</p>
+
 ---
 
 ## System Architecture
